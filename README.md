@@ -10,6 +10,11 @@ Dette kodeområdet kan bli lagt til som en **utvidelse** i MakeCode.
 * klikk på **Utvidelser** i menyen under tannhjulet
 * søk etter **https://github.com/olauk/juletre_tutorial** og importér
 
+## Tutorial
+
+* [tutorial](/juletre_tutorial/tutorial) 
+* [start tutorial](https://makecode.microbit.org/#tutorial:github:olauk/juletre_tutorial/tutorial)
+
 ## Rediger dette prosjektet
 
 For å redigere dette kodeområdet i MakeCode.
